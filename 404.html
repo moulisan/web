@@ -3,17 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>gcmouli.com has moved</title>
+    <meta name="robots" content="noindex">
+    <title>Page not found - GC Mouli</title>
     <script>
-        // Redirect to homepage after a brief delay
-        setTimeout(function() {
-            window.location.href = 'https://sonofcauverybook.in';
-        }, 3000); // 3 second delay
+        // An extra slash at the end (/dosawithmouli/) lands here: retry once without it.
+        (function () {
+            var path = window.location.pathname;
+            var trimmed = path.replace(/\/+$/, '');
+            if (trimmed && trimmed !== path) {
+                window.location.replace(window.location.origin + trimmed + window.location.search + window.location.hash);
+            }
+        })();
     </script>
+    <style>
+        body { margin: 0; padding: 20vh 1.5rem 0; background: #FAF8F5; color: #2C2416; font-family: Lora, Georgia, serif; text-align: center; line-height: 1.6; }
+        h1 { font-family: 'Playfair Display', Georgia, serif; }
+        a { color: #7C5E4A; }
+    </style>
 </head>
 <body>
-    <h1>gcmouli.com has moved.</h1>
-    <p>gcmouli.com has moved. You'll be redirected in 3 seconds.</p>
-    <p>If you're not redirected, <a href="https://gcmouli.com">click here</a>.</p>
+    <h1>Page not found</h1>
+    <p>That page isn't here. Try the <a href="/">homepage</a>, the <a href="/blog.html">blog</a> or <a href="/dosawithmouli.html">#DosaWithMouli</a>.</p>
 </body>
 </html>
